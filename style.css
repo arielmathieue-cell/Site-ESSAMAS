@@ -1,0 +1,133 @@
+/* Réglages généraux */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #2b2d42;
+  line-height: 1.6;
+}
+
+/* Barre de navigation */
+.entete {
+  background-color: #1e1e2e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  color: #4361ee;
+}
+
+.btn-nav {
+  background-color: #4361ee;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+.btn-nav:hover {
+  color: white !important;
+  background-color: #3651d4;
+}
+
+/* Bannière d'accueil */
+.hero {
+  background-color: #1e1e2e;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 25px auto;
+  color: #cccccc;
+}
+
+.btn-principal {
+  display: inline-block;
+  background-color: #4361ee;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Sections générales */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.fond-gris {
+  background-color: #f4f6f9;
+}
+
+.section h2 {
+  font-size: 26px;
+  margin-bottom: 35px;
+  color: #1e1e2e;
+}
+
+/* Grille de cartes avec Flexbox */
+.grille {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.carte {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.carte h3 {
+  color: #4361ee;
+  margin-bottom: 10px;
+}
+
+/* Contact & Pied de page */
+.infos-contact {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.pied-page {
+  background-color: #1e1e2e;
+  color: #aaaaaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
