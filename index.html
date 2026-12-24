@@ -1,83 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ESSAMAS — Développement Web & Solutions Numériques</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESSAMAS — Solutions Numériques, Web, Python & Java</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">ESSAMAS</div>
+      <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Expertises</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact" class="btn-nav">Contact</a>
+      </nav>
+    </header>
 
-  <!-- Barre de navigation -->
-  <header class="entete">
-    <div class="logo">ESSAMAS</div>
-    <nav class="menu">
-      <a href="#accueil">Accueil</a>
-      <a href="#services">Services</a>
-      <a href="#projets">Projets</a>
-      <a href="#contact" class="btn-nav">Contact</a>
-    </nav>
-  </header>
-
-  <!-- Section Principale (Hero) -->
-  <section id="accueil" class="hero">
-    <h1>Transformez vos idées en solutions web modernes</h1>
-    <p>Développeur Web Junior basé à Cotonou. Création de sites vitrines rapides, clairs et adaptés à vos besoins professionnels.</p>
-    <a href="#contact" class="btn-principal">Démarrer un projet</a>
-  </section>
-
-  <!-- Section Services -->
-  <section id="services" class="section">
-    <h2>Mes Compétences</h2>
-    <div class="grille">
-      <div class="carte">
-        <h3>Création de Sites Web</h3>
-        <p>Conception de pages vitrines modernes en HTML5 et CSS3 pour entreprises et indépendants.</p>
+    <section id="accueil" class="hero">
+      <div class="hero-content">
+        <span class="badge">Basé à Cotonou • Ouvert à l'international</span>
+        <h1>Transformez vos idées en solutions numériques avec <span>ESSAMAS</span></h1>
+        <p>
+          Création de sites web professionnels, automatisation intelligente avec Python,
+          développement d'applications Java robustes et collaboration moderne avec Git.
+        </p>
+        <div class="hero-buttons">
+          <a href="#services" class="btn-primary">Découvrir mes services</a>
+          <a href="#contact" class="btn-secondary">Démarrer un projet</a>
+        </div>
       </div>
-      <div class="carte">
-        <h3>Design Responsive</h3>
-        <p>Sites parfaitement lisibles sur ordinateur, tablette et smartphone.</p>
-      </div>
-      <div class="carte">
-        <h3>Maintenance & Code Propre</h3>
-        <p>Code structuré et sauvegardé professionnellement avec Git et VS Code.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Section Projets -->
-  <section id="projets" class="section fond-gris">
-    <h2>Mes Réalisations</h2>
-    <div class="grille">
-      <div class="carte">
-        <h3>Carte de Profil Numérique</h3>
-        <p>Première interface web conçue avec mise en page centrée et design épuré.</p>
-      </div>
-      <div class="carte">
-        <h3>Jeu « Devine le Nombre »</h3>
-        <p>Application interactive en console développée avec la logique Python.</p>
-      </div>
-      <div class="carte">
-        <h3>Calculatrice Interactive</h3>
-        <p>Programme de calcul arithmétique compilé et exécuté en Java.</p>
-      </div>
-    </div>
-  </section>
+    <section id="services" class="services">
+      <h2>Mes Piliers d'Expertise</h2>
+      <p class="section-subtitle">Des solutions sur mesure pour les entreprises, entrepreneurs et projets ambitieux.</p>
 
-  <!-- Section Contact -->
-  <section id="contact" class="section">
-    <h2>Me Contacter</h2>
-    <p>Un projet de site web ou une question ? Écrivez-moi directement :</p>
-    <div class="infos-contact">
-      <p><strong>Email :</strong> arielmathieue@gmail.com</p>
-      <p><strong>Localisation :</strong> Cotonou, Bénin</p>
-    </div>
-  </section>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🌐</div>
+          <h3>1. Développement Web (HTML / CSS)</h3>
+          <ul>
+            <li><strong>Vitrine officielle :</strong> Sites modernes et boutiques en ligne sans dépendance ni abonnement lourd.</li>
+            <li><strong>Solutions Clients :</strong> Création de sites pour entreprises, restaurants, hôtels et associations à Cotonou ou à l'international.</li>
+          </ul>
+        </div>
 
-  <!-- Pied de page -->
-  <footer class="pied-page">
-    <p>© 2026 ESSAMAS — Tous droits réservés.</p>
-  </footer>
+        <div class="card">
+          <div class="icon">🐍</div>
+          <h3>2. Python, Automatisation &amp; IA</h3>
+          <ul>
+            <li><strong>Automatisation :</strong> Scripts intelligents pour trier des fichiers Excel, envoyer des factures ou surveiller des données.</li>
+            <li><strong>IA &amp; Serveurs :</strong> Analyse financière, outils d'intelligence artificielle et architectures web performantes.</li>
+          </ul>
+        </div>
 
-</body>
+        <div class="card">
+          <div class="icon">☕</div>
+          <h3>3. Java &amp; Systèmes Robustes</h3>
+          <ul>
+            <li><strong>Applications Android :</strong> Développement d'applications mobiles fiables et rapides.</li>
+            <li><strong>Systèmes sécurisés :</strong> Logiciels de gestion, finance et architectures haute sécurité.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="icon">🔄</div>
+          <h3>4. Git &amp; Travail à Distance</h3>
+          <ul>
+            <li><strong>Collaboration internationale :</strong> Gestion professionnelle du code source avec Git et GitHub.</li>
+            <li><strong>Suivi rigoureux :</strong> Historique sécurisé et travail en équipe en temps réel depuis le Bénin vers le monde.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="about">
+      <div class="about-box">
+        <h2>Pourquoi choisir ESSAMAS ?</h2>
+        <p>
+          Alliant maîtrise technique et vision pratique, <strong>ESSAMAS</strong> accompagne les marques et les organisations
+          dans leur transformation digitale : de la vitrine en ligne élégante jusqu'aux outils d'automatisation sur mesure.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Parlons de votre projet</h2>
+      <p class="section-subtitle">Envoyez un message direct pour obtenir un devis ou discuter d'une collaboration.</p>
+
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="nom" placeholder="Votre nom ou entreprise" required />
+        <input type="email" id="email" placeholder="Votre adresse email" required />
+        <select id="sujet">
+          <option value="Site Web Vitrine">Création d'un Site Web Vitrine</option>
+          <option value="Automatisation Python">Automatisation / Script Python</option>
+          <option value="Application Java">Développement Java</option>
+          <option value="Autre collaboration">Autre projet / Collaboration</option>
+        </select>
+        <textarea id="message" rows="4" placeholder="Décrivez brièvement votre besoin..." required></textarea>
+        <button type="submit" class="btn-primary">Envoyer la demande</button>
+      </form>
+      <p id="confirmation" class="confirmation-msg"></p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 <strong>ESSAMAS</strong> — Cotonou, Bénin. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
