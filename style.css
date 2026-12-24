@@ -231,6 +231,29 @@ body {
   color: #4ade80;
   font-weight: bold;
 }
+/* Bouton flottant WhatsApp */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background-color: #25d366;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 13px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  z-index: 200;
+  transition: transform 0.2s;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.05);
+  background-color: #20ba5a;
+}
+
+
 
 /* Footer */
 footer {
