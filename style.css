@@ -262,46 +262,17 @@ footer {
   border-top: 1px solid #1e293b;
   color: #64748b;
   font-size: 14px;}
+}
 @media (max-width: 768px) {
   header,
   .navbar {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    padding: 10px 14px;
+    position: relative;
+    background-color: #0b1120;
+    padding: 10px 12px;
   }
 
-  nav,
-  .nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-  }
-
-  nav a,
-  .nav-links a {
-    white-space: nowrap;
-    font-size: 14px;
-  }
-
-  section,
-  [id] {
-    scroll-margin-top: 110px;
-  }
-
-  body {
-    padding-bottom: 95px;
-  }
-
-  .whatsapp-btn {
-    bottom: 16px;
-    right: 16px;
-    z-index: 999;
+  #contact {
+    padding-top: 24px;
   }
 }
+
