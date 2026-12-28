@@ -263,3 +263,47 @@ footer {
   color: #64748b;
   font-size: 14px;
 }
+/* Correctif affichage mobile */
+@media (max-width: 768px) {
+  header,
+  .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 14px;
+  }
+
+  nav,
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  nav a,
+  .nav-links a {
+    white-space: nowrap;
+    font-size: 14px;
+  }
+
+  section,
+  [id] {
+    scroll-margin-top: 110px;
+  }
+
+  body {
+    padding-bottom: 95px;
+  }
+
+  .whatsapp-btn {
+    bottom: 16px;
+    right: 16px;
+    z-index: 999;
+  }
+}
