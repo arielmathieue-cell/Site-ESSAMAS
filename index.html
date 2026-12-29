@@ -1,80 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ESSAMAS — Solutions Numériques</title>
-  <link rel="stylesheet" href="./style.css" />
-  <script src="./script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-
-    <div class="container nav-wrapper">
-      <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-      <a href="#accueil" class="brand">ESSAMAS</a>
-
-      <nav class="nav-links" aria-label="Navigation principale">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESSAMAS — Solutions Numériques, Web, Python & Java</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">ESSAMAS</div>
+      <nav>
         <a href="#accueil">Accueil</a>
-        <a href="#expertises">Expertises</a>
+        <a href="#services">Expertises</a>
         <a href="#apropos">À propos</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="#contact" class="btn-nav">Contact</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main id="accueil">
-    <section class="hero">
-      <div class="container">
-        <h1>ESSAMAS</h1>
+    <section id="accueil" class="hero">
+      <div class="hero-content">
+        <span class="badge">Basé à Cotonou • Ouvert à l'international</span>
+        <h1>Transformez vos idées en solutions numériques avec <span>ESSAMAS</span></h1>
         <p>
-          Solutions numériques, sites vitrines et automatisations conçues pour
-          les projets ambitieux.
+          Création de sites web professionnels, automatisation intelligente avec Python,
+          développement d'applications Java robustes et collaboration moderne avec Git.
         </p>
-        <a href="#contact" class="btn-primary">Contact</a>
+        <div class="hero-buttons">
+          <a href="#services" class="btn-primary">Découvrir mes services</a>
+          <a href="#contact" class="btn-secondary">Démarrer un projet</a>
+        </div>
       </div>
     </section>
 
-    <section id="expertises" class="section">
-      <div class="container highlight-box">
+    <section id="services" class="services">
+      <h2>Mes Piliers d'Expertise</h2>
+      <p class="section-subtitle">Des solutions sur mesure pour les entreprises, entrepreneurs et projets ambitieux.</p>
+
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🌐</div>
+          <h3>1. Développement Web (HTML / CSS)</h3>
+          <ul>
+            <li><strong>Vitrine officielle :</strong> Sites modernes et boutiques en ligne sans dépendance ni abonnement lourd.</li>
+            <li><strong>Solutions Clients :</strong> Création de sites pour entreprises, restaurants, hôtels et associations à Cotonou ou à l'international.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="icon">🐍</div>
+          <h3>2. Python, Automatisation &amp; IA</h3>
+          <ul>
+            <li><strong>Automatisation :</strong> Scripts intelligents pour trier des fichiers Excel, envoyer des factures ou surveiller des données.</li>
+            <li><strong>IA &amp; Serveurs :</strong> Analyse financière, outils d'intelligence artificielle et architectures web performantes.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="icon">☕</div>
+          <h3>3. Java &amp; Systèmes Robustes</h3>
+          <ul>
+            <li><strong>Applications Android :</strong> Développement d'applications mobiles fiables et rapides.</li>
+            <li><strong>Systèmes sécurisés :</strong> Logiciels de gestion, finance et architectures haute sécurité.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="icon">🔄</div>
+          <h3>4. Git &amp; Travail à Distance</h3>
+          <ul>
+            <li><strong>Collaboration internationale :</strong> Gestion professionnelle du code source avec Git et GitHub.</li>
+            <li><strong>Suivi rigoureux :</strong> Historique sécurisé et travail en équipe en temps réel depuis le Bénin vers le monde.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="about">
+      <div class="about-box">
         <h2>Pourquoi choisir ESSAMAS ?</h2>
         <p>
-          Alliant maîtrise technique et vision pratique, ESSAMAS accompagne les
-          marques et les organisations dans leur transformation digitale : de la
-          vitrine en ligne élégante jusqu'aux outils d'automatisation sur mesure.
+          Alliant maîtrise technique et vision pratique, <strong>ESSAMAS</strong> accompagne les marques et les organisations
+          dans leur transformation digitale : de la vitrine en ligne élégante jusqu'aux outils d'automatisation sur mesure.
         </p>
       </div>
     </section>
 
-HEAD
-    <section id="apropos" class="section">
-      <div class="container">
-        <h2>À propos</h2>
-        <p>
-          Studio indépendant orienté résultats, clarté et réactivité sur le
-          web, l'automatisation Python et les applications Java.
-        </p>
-      </div>
     <section id="contact" class="contact">
       <h2>Parlons de votre projet</h2>
       <p class="section-subtitle">Envoyez un message direct pour obtenir un devis ou discuter d'une collaboration.</p>
-
-      <form id="contactForm" class="contactForm" action="[https://formspree.io/f/mpprboqg method="POST">.
-        <input type="text" id="nom" placeholder="Votre nom ou entreprise" required />
-        <input type="email" id="email" placeholder="Votre adresse email" required />
-        <select id="sujet">
-          <option value="Site Web Vitrine">Création d'un Site Web Vitrine</option>
-          <option value="Automatisation Python">Automatisation / Script Python</option>
-          <option value="Application Java">Développement Java</option>
-          <option value="Autre collaboration">Autre projet / Collaboration</option>
-        </select>
-        <textarea id="message" rows="4" placeholder="Décrivez brièvement votre besoin..." required></textarea>
-        <button type="submit" class="btn-primary">Envoyer la demande</button>
-      </form>
+<form id="contactForm" class="contact-form" action="https://formspree.io/f/mpprboqg" method="POST">
+    <input type="text" id="nom" name="nom" placeholder="Votre nom ou entreprise" required />
+    <input type="email" id="email" name="email" placeholder="Votre adresse email" required />
+    <select id="sujet" name="sujet">
+        <option value="Site Web Vitrine">Création d'un Site Web Vitrine</option>
+        <option value="Automatisation Python">Automatisation / Script Python</option>
+        <option value="Application Java">Développement Java</option>
+        <option value="Autre collaboration">Autre projet / Collaboration</option>
+    </select>
+    <textarea id="message" name="message" rows="4" placeholder="Décrivez brièvement votre besoin..." required></textarea>
+    <button type="submit" class="btn-primary">Envoyer la demande</button>
+</form>
+      
       <p id="confirmation" class="confirmation-msg"></p>
     </section>
-  <footer class="site-footer">
-    <div class="container">
-      &copy; 2026 <strong>ESSAMAS</strong> — Cotonou, Bénin. Tous droits réservés.
-    </div>
-  </footer>
+
+    <footer>
+      <p>&copy; 2026 <strong>ESSAMAS</strong> — Cotonou, Bénin. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
