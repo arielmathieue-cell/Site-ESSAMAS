@@ -1,26 +1,59 @@
-document.getElementById("contactForm").addEventListener("submit", async function (event) {
-  event.preventDefault();
+document.addEventListener("DOMContentLoaded", function () {
+  var form = document.getElementById("contactForm");
+  var confirmation = document.getElementById("confirmation");
 
-  const form = this;
-  const nom = document.getElementById("nom").value;
-  const confirmation = document.getElementById("confirmation");
-  const formData = new FormData(form);
+  if (!form || !confirmation) {
+    return;
+  }
 
-  confirmation.textContent = "Envoi en cours...";
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
 
-  try {
-    const response = await fetch(form.action, {
+    var nomInput = document.getElementById("nom");
+    var nom = nomInput ? nomInput.value.trim() : "";
+    var formData = new FormData(form);
+
+    confirmation.textContent = "Envoi en cours...";
+
+    fetch(form.action, {
       method: "POST",
       body: formData,
-    });
+      headers: {
+        Accept: "application/json"
+      }
+    })
+      .then(function (response) {
+        if (response.ok) {
+          confirmation.textContent = nom
+            ? "Merci " + nom + " ! Votre demande a bien été envoyée."
+            : "Merci ! Votre demande a bien été envoyée.";
+          form.reset();
+          return null;
+        }
 
-    if (response.ok) {
-      confirmation.textContent = "Merci " + nom + " ! Votre demande a bien été envoyée.";
-      form.reset();
-    } else {
-      confirmation.textContent = "Une erreur est survenue. Réessayez ou contactez-moi sur WhatsApp.";
-    }
-  } catch (error) {
-    confirmation.textContent = "Erreur de connexion. Vérifiez votre accès internet.";
-  }
+        return response.json().catch(function () {
+          return null;
+        });
+      })
+      .then(function (data) {
+        if (data === null) {
+          return;
+        }
+
+        if (data && Array.isArray(data.errors) && data.errors.length > 0) {
+          confirmation.textContent = data.errors
+            .map(function (err) {
+              return err.message;
+            })
+            .join(" ");
+        } else {
+          confirmation.textContent =
+            "Une erreur est survenue. Réessayez ou contactez-moi sur WhatsApp.";
+        }
+      })
+      .catch(function () {
+        confirmation.textContent =
+          "Erreur de connexion. Vérifiez votre accès internet.";
+      });
+  });
 });
